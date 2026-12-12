@@ -1,0 +1,115 @@
+.card {
+  border-radius: 10px;
+  position: relative;
+  top: 100px;
+  width: 60%;
+  background-color: aquamarine;
+  height: 430px;
+  padding-top: 50px;
+}
+
+.card button {
+  width: 15%;
+  height: 30px;
+  background-color: transparent;
+  border: solid 1px black;
+  border-radius: 7px;
+
+}
+
+.card input {
+  width: 40%;
+  height: 35px;
+  background-color: transparent;
+  border: solid 1px black;
+  border-radius: 7px;
+}
+
+.card p {
+  border: solid 1px black;
+  color: black;
+  border-radius: 7px;
+  height: 30px;
+  width: 4.5%;
+  position: relative;
+  left: 320px;
+  top: 10px;
+}
+.youtube{
+  border: solid 1px black;
+  width: 60%;
+  height: 350px;
+  background-color: rgb(153, 238, 210);
+  overflow: auto;
+}
+.youtube img{
+  width: 100%;
+  height: 200px;
+}
+.part-youtube{
+   float: left;
+  margin: 10px;
+  width: 45%;
+}
+.buttons{
+  display: flex;
+  gap: 40px;
+  margin-left: 50px;
+}
+.buttons span{
+  margin-left: 20px;
+  letter-spacing: 4px;
+}
+.buttons button{
+  height: 30px;
+  width: 30%;
+  background-color: rgb(240, 146, 146);
+  border: solid 1px black;
+  color: black;
+  border-radius: 10px;
+}
+.part-2-youtube{
+  position: relative;
+  left: 50px;
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+}
+.part-2-youtube  input{
+  height: 25px;
+  position: relative;
+  top: 7px;
+  left: 10px;
+  width: 70%;
+  font-size: 15px;
+  background-color: rgb(240, 146, 146);
+  border: solid 1px black;
+  border-radius: 10px;
+  color: black;
+}
+.mini-card{
+  border: solid 1px black;
+  border-radius: 10px;
+  width: 70%;
+  height: 35px;
+  position: relative;
+  left: 12px;
+  top: 20px;
+  text-align: center;
+} 
+.mini-card h2{
+  font-size: 19px;
+}
+.fa-comment{
+  color: black;
+}
+.buttons-part-1{
+  border: solid 1px black;
+  padding: 3px;
+  border-radius: 10px;
+}
+.buttons-part-2{
+  border: solid 1px black;
+  padding: 3px;
+  border-radius: 10px;
+}
